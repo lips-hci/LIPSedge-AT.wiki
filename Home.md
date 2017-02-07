@@ -1,6 +1,6 @@
-# README #
+LIPS is a leading company in Taiwan specialized in Time-of-Flight (ToF) and Stereo vision technology including middleware and hardware ranging from consumer to industrial products such as 3D Scanning, 3D Surveillance, Gaming, Smart TVs, Biometric Recognition, Robotics,…etc.
 
-This README is for the user who
+This Wiki is for the user who
 
 * Want to develop application with LIPS 3D depth camera.
 * Already has a LIPS camera module on hand.
