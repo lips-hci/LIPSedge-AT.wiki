@@ -2,7 +2,23 @@
 
 #Table of Contents#
 
-- [Introduction](#Introduction)
+- [Introduction](#introduction)
+- [Hardware Setup](#hardware-setup)
+- [System Requirements](#system-requirements)
+- [Run Example Program](#run-example-program)
+	- [Run NiRecorder](#run-nirecorder)
+	- [Run UDP server](#run-udp-server)
+	- [Run UDP receiver](#run-udp-receiver)
+- [Develop for PC Application](#develop-for-pc-application)
+	- [Install Git](#install-git)
+	- [Download sample code](#download-sample-code)
+	- [Build samples](#build-samples)
+	- [Build your own application](#build-your-own-application)
+- [Develop for ARM Platform Application](#develop-for-arm-platform-application)
+	- [Environment setup](#environment-setup)
+	- [Build LIPS Sample](#build-lips-sample)
+		- [Build NiRecorder](#build-nirecorder)
+		- [Build NiUDPServer](#build-niudpserver)
 
 #Introduction#
 
@@ -19,18 +35,21 @@ This Wiki is for the user who
 If you don't have one and are interesting with it, please contact with us by e-mail [info@lips-hci.com](mailto:info@lips-hci.com)
 
 >Note
->If you are the user of LIPSedge AT, please see the [[LIPSedge DL|Home-(LIPSedge-DL)]] wiki page.
+
+>If you are the user of LIPSedge AT, please see the [[LIPSedge DL|Home]] wiki page.
+
+#Hardware Setup#
+
 
 #System Requirements#
 
 * Ubuntu 14.04 or later
 
-
-#Hardware Setup#
-
 #Run Example Program#
 
-##UDP server##
+##Run NiRecorder##
+
+##Run UDP server##
 
 To run NiUDPServer, the depth camera module should be attached, and you should exactly know client's IP address. For example, client's IP address is 192.168.1.2:
 
@@ -38,7 +57,7 @@ To run NiUDPServer, the depth camera module should be attached, and you should e
 ./NiUDPServer 192.168.1.2
 ```
 
-##UDP receiver##
+##Run UDP receiver##
 
 And run NiUDPClient, you don't need camera module, but OpenCV should be installed well. And you also need to know server's IP address. For example, server's IP address is 192.168.1.10:
 
@@ -48,7 +67,7 @@ And run NiUDPClient, you don't need camera module, but OpenCV should be installe
 
 #Develop for PC Application#
 
-##Install GIT##
+##Install Git##
 
 ```
 sudo apt-get install git-core
@@ -63,7 +82,7 @@ git clone https://github.com/lips-hci/openni_linux.git LIPS_Sample
 
 ##Build Samples##
 
-### NiUDPClient ###
+###Build NiUDPClient###
 
 ```
 cd LIPS_Sample/NiUDPClient
@@ -122,14 +141,14 @@ Then compile the source in the same way
 CXX=g++ make
 ```
 
-###NiRecorder###
+###Build NiRecorder###
 
 ```
 cd LIPS_Sample/NiRecorder
 CXX=g++ make
 ```
 
-###NiUDPServer###
+###Build NiUDPServer###
 
 ```
 cd LIPS_Sample/NiUDPServer

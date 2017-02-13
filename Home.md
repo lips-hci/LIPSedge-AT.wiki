@@ -5,9 +5,10 @@
 - [Introduction](#introduction)
 - [Hardware Setup](#hardware-setup)
 - [System Requirements and Environment Preparing](#system-requirements-and-environment-preparing)
-    - [Update and upgrade apt](#update-and-upgrade-apt)
+    - [Supported Linux Distribution](#supported-linux-distribution)
+	- [Update and upgrade apt](#update-and-upgrade-apt)
     - [Install OpenCV](#install-opencv)
-	- [Install USB-1.0 library](#install-usb-1.0-library)
+	- [Install USB library](#install-usb-library)
 	- [Install LIPS camera SDK](#install-lips-camera-sdk)
 - [Run Example Program](#run-example-program)
 	- [NiViewer](#niviewer)
@@ -18,7 +19,6 @@
 	- [Build samples](#build-samples)
 	- [Build your own application](#build-your-own-application)
 	
-
 #Introduction#
 
 LIPS is a leading company in Taiwan specialized in Time-of-Flight (ToF) and Stereo vision technology including middleware and hardware ranging from consumer to industrial products such as 3D Scanning, 3D Surveillance, Gaming, Smart TVs, Biometric Recognition, Robotics,…etc.
@@ -41,11 +41,13 @@ If you don't have one and are interesting with it, please contact with us by e-m
 
 #System Requirements and Environment Preparing#
 
+##Supported Linux Distribution##
+
 * Ubuntu 14.04 or later
 
 ##Update and upgrade apt##
 
-Makesure all need tool for the following installation can be found. You can run apt update and upgrade first.
+Makesure all needed tool for the following installation can be found. You can run apt update and upgrade first.
 
 ```
 sudo apt-get update
@@ -54,7 +56,7 @@ sudo apt-get upgrade
 
 ##Install OpenCV##
 
-OpenCV is a famous computer vision library. LIPS SDK need to use OpenCV.
+OpenCV is a famous computer vision library that LIPS SDK need.
 
 * Install required packages for building OpenCV 2.
 
@@ -99,7 +101,7 @@ make
 sudo make install
 ```
 
-##Install USB-1.0 library##
+##Install USB library##
 
 ```
 sudo apt-get install libusb-1.0-0
