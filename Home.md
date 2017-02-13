@@ -3,6 +3,21 @@
 #Table of Contents#
 
 - [Introduction](#introduction)
+- [Hardware Setup](#hardware-setup)
+- [System Requirements and Environment Preparing](#system-requirements-and-environment-preparing)
+    - [Update and upgrade apt](#update-and-upgrade-apt)
+    - [Install OpenCV](#install-opencv)
+	- [Install USB-1.0 library](#install-usb-1.0-library)
+	- [Install LIPS camera SDK](#install-lips-camera-sdk)
+- [Run Example Program](#run-example-program)
+	- [NiViewer](#niviewer)
+	- [NiSimpleViewer](#nisimpleviewer)
+- [Develop for PC Application](#develop-for-pc-application)
+	- [Install Git](#install-git)
+	- [Download sample code](#download-sample-code)
+	- [Build samples](#build-samples)
+	- [Build your own application](#build-your-own-application)
+	
 
 #Introduction#
 
@@ -24,11 +39,11 @@ If you don't have one and are interesting with it, please contact with us by e-m
 
 #Hardware Setup#
 
-#System Requirements & Environment Preparing#
+#System Requirements and Environment Preparing#
 
 * Ubuntu 14.04 or later
 
-##Update and Upgrade apt##
+##Update and upgrade apt##
 
 Makesure all need tool for the following installation can be found. You can run apt update and upgrade first.
 
@@ -126,7 +141,7 @@ Enter LIPS SDK root folder and execute:
 
 #Develop for PC Application#
 
-##Install GIT##
+##Install Git##
 
 Install Git if you didn't install before.
 
@@ -142,7 +157,7 @@ Download the project into the SDK folder via Git clone form this repository.
 git clone https://github.com/lips-hci/openni_linux.git LIPS_Sample
 ```
 
-##Build Samples##
+##Build samples##
 
 ###NiSimpleViewer###
 
