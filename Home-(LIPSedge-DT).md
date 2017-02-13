@@ -1,8 +1,8 @@
-#Welcom to LIPS' World#
+#LIPSedge DL User Guide#
 
 #Table of Contents#
 
-- [Introduction](#Introduction)
+- [Introduction](#introduction)
 
 #Introduction#
 
@@ -17,14 +17,29 @@ This Wiki is for the user who
 * Develop application with OpenNI 1.5
 
 If you don't have one and are interesting with it, please contact with us by e-mail [info@lips-hci.com](mailto:info@lips-hci.com)
-If you are the user of LIPSedge AT, please see the LIPSedge AT wiki page.
 
-#System Requirements#
+> ###Note###
+
+> If you are the user of LIPSedge AT, please see the [[LIPSedge AT|LIPSedge-AT]] wiki page.
+
+#Hardware Setup#
+
+#System Requirements & Environment Preparing#
 
 * Ubuntu 14.04 or later
 
+##Update and Upgrade apt##
+
+Makesure all need tool for the following installation can be found. You can run apt update and upgrade first.
+
+```
+sudo apt-get update
+sudo apt-get upgrade
+```
 
 ##Install OpenCV##
+
+OpenCV is a famous computer vision library. LIPS SDK need to use OpenCV.
 
 * Install required packages for building OpenCV 2.
 
@@ -32,13 +47,18 @@ If you are the user of LIPSedge AT, please see the LIPSedge AT wiki page.
 sudo apt-get install cmake pkg-config libgtk2.0-dev
 ```
 
-* Download OpenCV source code from https://github.com/opencv/opencv/releases.
+* Download OpenCV 2 source code from [here](http://opencv.org/downloads.html).
 
 * Extract and enter OpenCV root folder, for example
 
 ```
-cd ~/opencv-2.4.11
+cd ~/opencv-2.4.13
 ```
+
+> ###Note###
+
+> The Path of "opencv-2.4.13" is depended on the current version of OpenCV 2. The newest version number may be biger than "2.4.13"
+
 
 * Create a folder for cmake and change directory to it, for example,
 
@@ -82,44 +102,40 @@ sudo apt-get install libusb-1.0-0
 sudo ./install.sh
 ```
 
-
-#Hardware Setup#
-
-##LIPSedge AT##
-
-##LIPSedge DL##
-
 #Run Example Program#
-
-##Environment setup##
 
 ##NiViewer##
 
-##UDP server##
-
-To run NiUDPServer, the depth camera module should be attached, and you should exactly know client's IP address. For example, client's IP address is 192.168.1.2:
+Enter LIPS SDK root folder and execute:
 
 ```
-./NiUDPServer 192.168.1.2
+./Samples/Bin/x64-Release/NiViewer
 ```
 
-##UDP receiver##
+> ###Note###
 
-And run NiUDPClient, you don't need camera module, but OpenCV should be installed well. And you also need to know server's IP address. For example, server's IP address is 192.168.1.10:
+> "Samples/Bin/x64-Release/" is the path which LIPS SDK put the example exective file into. It is different according to the platform of LIPS-SDK.
 
-```
-./NiUDPClient 192.168.1.10 fromClient
-```
+> * x86+OpenNI1.5 -> Samples/Bin/x86-Release/
+
+> * x64+OpenNI1.5 -> Samples/Bin/x64-Release/
+
+> * x86/x64+OpenNI2.2 -> Tools/
+
+##NiSimpleViewer##
 
 #Develop for PC Application#
 
 ##Install GIT##
+
+Install Git if you didn't install before.
 
 ```
 sudo apt-get install git-core
 ```
 
 ##Download sample code##
+
 Download the project into the SDK folder via Git clone form this repository.
 
 ```
@@ -128,38 +144,12 @@ git clone https://github.com/lips-hci/openni_linux.git LIPS_Sample
 
 ##Build Samples##
 
-###The examples run on AT###
-
-####NiRecorder####
-
-```
-cd LIPS_Sample/NiRecorder
-CXX=g++ make
-```
-
-####NiSimpleViewer####
+###NiSimpleViewer###
 
 ```
 cd LIPS_Sample/NiSimpleViewer
 CXX=g++ make
 ```
-
-##### NiUDPServer #####
-
-```
-cd LIPS_Sample/NiUDPServer
-CXX=g++ make
-```
-
-###The examples run on PC###
-
-#### NiUDPClient ####
-
-```
-cd LIPS_Sample/NiUDPClient
-CXX=g++ make
-```
-
 
 ## Build your own application ##
 You can base the samples we provided to develop your own application. What you need to know to edit Makefile are:
@@ -167,47 +157,3 @@ You can base the samples we provided to develop your own application. What you n
 * Append the source files' name to SRC
 * According the path related to SDK, modify the CPPFLAGS and LDFLAGS appropriately. i.e., you man need to add -I and -L to the correct location.
 * You can also use Clang to compile your application by change CXX from g++ to clang.
-
-# Develop for ARM Platform Application #
-
-##Environment setup##
-
-For LIPSedge AT developer, since LIPSedge AT is ARM-based CPU architecture platform, we suggest to use [docker] (https://www.docker.com/) to develop the application to save your time of establishing a cross-compile OpenNI-installed environment. You could pull the image from Docker Hub by following command
-
-```
-docker pull lips/aarch32_openni
-```
-
-Be noted, please install QEMU to emulate ARM CPU architecture on your work station, like the commands below:
-
-```
-apt-get install qemu qemu-user-static binfmt-support
-update-binfmts --enable qemu-arm
-```
-
-Then you could use 'docker run' command to launch the container
-
-```
-docker run -it -v /usr/bin/qemu-arm-static:/usr/bin/qemu-arm-static lips/aarch32_openni /bin/bash
-```
-
-## Build LIPS Sample ##
-Please refer the section "Download LIPS Sample Code" to download sample code from github, and modify the compile flags defined in Makefile, i.e., modify CPPFLAGS and LDFLAGS from
-
-```
--I../../Include
--L../../Lib
-```
-
-to
-
-```
--I/usr/include/ni
--L/usr/lib
-```
-
-Then compile the source in the same way
-
-```
-CXX=g++ make
-```
