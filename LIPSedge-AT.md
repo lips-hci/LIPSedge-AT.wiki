@@ -15,8 +15,8 @@
 	- [Build samples](#build-samples)
 	- [Build your own application](#build-your-own-application)
 - [Develop for ARM Platform Application](#develop-for-arm-platform-application)
-	- [Environment setup](#environment-setup)
-	- [Build LIPS Sample](#build-lips-sample)
+	- [Setup docker for developing ARM application](#setup-docker-for-developing-arm-application)
+	- [Build Samples in docker](#build-samples-in-docker)
 		- [Build NiRecorder](#build-nirecorder)
 		- [Build NiUDPServer](#build-niudpserver)
 
@@ -36,7 +36,7 @@ If you don't have one and are interesting with it, please contact with us by e-m
 
 >Note
 
->If you are the user of LIPSedge AT, please see the [[LIPSedge DL|Home]] wiki page.
+>If you are the user of LIPSedge DL, please see the [[LIPSedge DL|Home]] wiki page.
 
 #Hardware Setup#
 
@@ -99,9 +99,9 @@ You can base the samples we provided to develop your own application. What you n
 
 # Develop for ARM Platform Application #
 
-##Environment setup##
+##Setup docker for developing ARM application##
 
-For LIPSedge AT developer, since LIPSedge AT is ARM-based CPU architecture platform, we suggest to use [docker] (https://www.docker.com/) to develop the application to save your time of establishing a cross-compile OpenNI-installed environment. You could pull the image from Docker Hub by following command
+Since LIPSedge AT is ARM-based CPU architecture platform, we suggest to use [docker] (https://www.docker.com/) to develop the application to save the time of establishing a cross-compile OpenNI-installed environment. Developers could pull the image from Docker Hub by following command
 
 ```
 docker pull lips/aarch32_openni
@@ -120,8 +120,8 @@ Then you could use 'docker run' command to launch the container
 docker run -it -v /usr/bin/qemu-arm-static:/usr/bin/qemu-arm-static lips/aarch32_openni /bin/bash
 ```
 
-## Build LIPS Sample ##
-Please refer the section "Download LIPS Sample Code" to download sample code from github, and modify the compile flags defined in Makefile, i.e., modify CPPFLAGS and LDFLAGS from
+##Build samples in docker##
+Please refer the section ["Download LIPS Sample Code" ](#download-sample-code)to download sample code from github, and modify the compile flags defined in Makefile, i.e., modify CPPFLAGS and LDFLAGS from
 
 ```
 -I../../Include
