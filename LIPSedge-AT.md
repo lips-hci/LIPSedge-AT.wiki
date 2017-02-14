@@ -3,8 +3,11 @@
 #Table of Contents#
 
 - [Introduction](#introduction)
-- [Hardware Setup](#hardware-setup)
+- [Environment Setup](#environment-setup)
 - [System Requirements](#system-requirements)
+    - [Supported Linux Distribution](#supported-linux-distribution)
+	- [Update and upgrade apt](#update-and-upgrade-apt)
+    - [Install OpenCV](#install-opencv)
 - [Run Example Program](#run-example-program)
 	- [Run NiRecorder](#run-nirecorder)
 	- [Run UDP server](#run-udp-server)
@@ -38,20 +41,102 @@ If you don't have one and are interesting with it, please contact with us by e-m
 
 >If you are the user of LIPSedge DL, please see the [[LIPSedge DL|Home]] wiki page.
 
-#Hardware Setup#
+#Environment Setup#
 
+This section describe how to connect the LIPSedge AT and operate it.
+
+##Check information via UART-USB##
+
+* Connect UART-USB in LIPSedge AT with PC-USB3.0 port
+
+!images/PortsInAT.png!
+
+* Connect LIPSedge AT to the ethernet which has DHCP server 
+* Login into Linux in LIPSedge AT (root/nopassword)
+* Use ipconfig to check IP address of LIPSedge AT
+
+##Data transfer via ethernet##
+
+* Use FTP client to connet the FTP server on LIPSedge AT (root/nopassword)
+* Send file into LIPSedge AT via FTP
 
 #System Requirements#
 
+##Supported Linux Distribution##
+
 * Ubuntu 14.04 or later
+
+##Update and upgrade apt##
+
+Makesure all needed tool for the following installation can be found. You can run apt update and upgrade first.
+
+```
+sudo apt-get update
+sudo apt-get upgrade
+```
+
+##Install OpenCV##
+
+OpenCV is a famous computer vision library that LIPS SDK need.
+
+* Install required packages for building OpenCV 2.
+
+```
+sudo apt-get install cmake pkg-config libgtk2.0-dev
+```
+
+* Download OpenCV 2 source code from [here](http://opencv.org/downloads.html).
+
+* Extract and enter OpenCV root folder, for example
+
+```
+cd ~/opencv-2.4.13
+```
+
+> ###Note###
+
+> The Path of "opencv-2.4.13" is depended on the current version of OpenCV 2. The newest version number may be biger than "2.4.13"
+
+
+* Create a folder for cmake and change directory to it, for example,
+
+```
+mkdir build && cd build
+```
+
+* Enter following command to generate cmake files
+
+```
+cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local ..
+```
+
+* Once generation is done, enter make command to start the build
+
+```
+make
+```
+
+* Then, install OpenCV to your system, administrator permission may required.
+
+```
+sudo make install
+```
 
 #Run Example Program#
 
 ##Run NiRecorder##
 
+NiRecorder is a sample program to record depth data and RGB data into a .oni file. It record 100 frames in every executing. For developer, it is a easy way to verify sensor work well or not. You can execute the command:
+
+```
+./NiRecorder
+```
+
+Then you can get a recording.oni file in the same directory. The recording.oni can be playbacked by NiReader.exe in Windows/Linux.
+
 ##Run UDP server##
 
-To run NiUDPServer, the depth camera module should be attached, and you should exactly know client's IP address. For example, client's IP address is 192.168.1.2:
+Before running NiUDPServer on LIPSedge AT, the LIPSedge AT need connect via ethernet to the client, which should be a PC and ready to run "UDP receiver". And you must exactly know client's IP address. For example, if client's IP address is 192.168.1.2, you need execute the command:
 
 ```
 ./NiUDPServer 192.168.1.2
@@ -59,10 +144,10 @@ To run NiUDPServer, the depth camera module should be attached, and you should e
 
 ##Run UDP receiver##
 
-And run NiUDPClient, you don't need camera module, but OpenCV should be installed well. And you also need to know server's IP address. For example, server's IP address is 192.168.1.10:
+For running NiUDPClient in PC, you need [pre-install OpenCV](#install-opencv). And you also need to know server's IP address. For example, server's IP address is 192.168.1.10:
 
 ```
-./NiUDPClient 192.168.1.10 fromClient
+./NiUDPClient 192.168.1.10
 ```
 
 #Develop for PC Application#
