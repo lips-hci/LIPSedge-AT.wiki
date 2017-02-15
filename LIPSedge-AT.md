@@ -52,15 +52,16 @@ This section describe how to connect the LIPSedge AT and operate it.
 * Connect UART-USB in LIPSedge AT with PC-USB3.0 port
 ![AT Ports](https://raw.githubusercontent.com/wiki/samjeng/openni_linux/images/PortsInAT.png)
 * Connect LIPSedge AT to the ethernet which has DHCP server 
-* Use terminal tool like [TeraTerm](https://ttssh2.osdn.jp/) to connect LIPSedge AT Linux console.
+* Use terminal tool, like [TeraTerm](https://ttssh2.osdn.jp/), to connect LIPSedge AT Linux console.
 ![UART Setup](https://raw.githubusercontent.com/wiki/samjeng/openni_linux/images/SerialPortSetup.PNG)
-* Login into Linux in LIPSedge AT (root/nopassword)
+* Login into Linux in LIPSedge AT. If you need the login account and password, please contact with us by [info@lips-hci.com](mailto:info@lips-hci.com).
 ![Login Page in AT](https://raw.githubusercontent.com/wiki/samjeng/openni_linux/images/ATLogin.PNG)
 * Use ipconfig to check IP address of LIPSedge AT
 
 ##Data transfer via ethernet##
 
-* Use FTP client to connet the FTP server on LIPSedge AT (root/nopassword)
+* Use FTP client, like [Filezilla](https://filezilla-project.org/), to connet the FTP server on LIPSedge AT. If you need the login account and password, please contact with us by [info@lips-hci.com](mailto:info@lips-hci.com).
+![AT Ports](https://raw.githubusercontent.com/wiki/samjeng/openni_linux/images/FileZillaSetup.PNG)
 * Send file into LIPSedge AT via FTP
 
 #System Requirements#
