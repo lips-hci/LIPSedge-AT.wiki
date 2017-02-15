@@ -53,6 +53,7 @@ This section describe how to connect the LIPSedge AT and operate it.
 ![AT Ports](https://raw.githubusercontent.com/wiki/samjeng/openni_linux/images/PortsInAT.png)
 * Connect LIPSedge AT to the ethernet which is under DHCP service. 
 * Use terminal tool, like [TeraTerm](https://ttssh2.osdn.jp/), to connect LIPSedge AT Linux console.
+
 > ###Note###
 > UART Setup is 115200 and 8n1 as the following picture.
 
