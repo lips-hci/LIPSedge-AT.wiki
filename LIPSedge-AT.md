@@ -51,11 +51,17 @@ This section describe how to connect the LIPSedge AT and operate it.
 
 * Connect UART-USB in LIPSedge AT with PC-USB3.0 port
 ![AT Ports](https://raw.githubusercontent.com/wiki/samjeng/openni_linux/images/PortsInAT.png)
-* Connect LIPSedge AT to the ethernet which has DHCP server 
+* Connect LIPSedge AT to the ethernet which is under DHCP service. 
 * Use terminal tool, like [TeraTerm](https://ttssh2.osdn.jp/), to connect LIPSedge AT Linux console.
+> ###Note###
+> UART Setup is 115200 and 8n1 as the following picture.
+
 ![UART Setup](https://raw.githubusercontent.com/wiki/samjeng/openni_linux/images/SerialPortSetup.PNG)
+
 * Login into Linux in LIPSedge AT. If you need the login account and password, please contact with us by [info@lips-hci.com](mailto:info@lips-hci.com).
+
 ![Login Page in AT](https://raw.githubusercontent.com/wiki/samjeng/openni_linux/images/ATLogin.PNG)
+
 * Use ipconfig to check IP address of LIPSedge AT
 
 ##Data transfer via ethernet##
@@ -136,6 +142,8 @@ NiRecorder is a sample program to record depth data and RGB data into a .oni fil
 ./NiRecorder
 ```
 
+> Note: The NiRecorder should run on LIPSedge AT.
+
 Then you can get a recording.oni file in the same directory. The recording.oni can be playbacked by NiReader.exe in Windows/Linux.
 
 ##Run UDP server##
@@ -146,9 +154,11 @@ Before running NiUDPServer on LIPSedge AT, the LIPSedge AT need connect via ethe
 ./NiUDPServer 192.168.1.2
 ```
 
+> Note: The NiUDPServer should run on LIPSedge AT.
+
 ##Run UDP receiver##
 
-For running NiUDPClient in PC, you need [pre-install OpenCV](#install-opencv). And you also need to know server's IP address. For example, server's IP address is 192.168.1.10:
+For running NiUDPClient on PC, you need [pre-install OpenCV](#install-opencv). And you also need to know server's IP address. For example, server's IP address is 192.168.1.10:
 
 ```
 ./NiUDPClient 192.168.1.10
