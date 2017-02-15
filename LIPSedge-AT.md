@@ -4,6 +4,8 @@
 
 - [Introduction](#introduction)
 - [Environment Setup](#environment-setup)
+	- [Check information via UART-USB](#check-information-via-uart-usb)
+	- [Data transfer via ethernet](#data-transfer-via-ethernet)
 - [System Requirements](#system-requirements)
     - [Supported Linux Distribution](#supported-linux-distribution)
 	- [Update and upgrade apt](#update-and-upgrade-apt)
@@ -30,7 +32,7 @@ We have two different model for different user. See more introduction in
 
 This Wiki is for the user who
 
-* Already has a LIPS 3D camera, LIPSedge DL, on hand and want to run example program.
+* Already has a LIPS 3D camera, LIPSedge AT, on hand and want to run example program.
 * OR want to develop application with LIPS 3D depth camera.
 * The target platform is Linux
 * Develop application with OpenNI 1.5
