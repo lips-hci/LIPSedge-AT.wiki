@@ -64,18 +64,13 @@ OpenCV is a famous computer vision library that LIPS SDK need.
 sudo apt-get install cmake pkg-config libgtk2.0-dev
 ```
 
-* Download OpenCV 2 source code from [here](http://opencv.org/downloads.html).
+* Download OpenCV 2.4.11 Linux version source code from [here](http://opencv.org/downloads.html).
 
 * Extract and enter OpenCV root folder, for example
 
 ```
-cd ~/opencv-2.4.13
+cd ~/opencv-2.4.11
 ```
-
-> ###Note###
-
-> The Path of "opencv-2.4.13" is depended on the current version of OpenCV 2. The newest version number may be biger than "2.4.13"
-
 
 * Create a folder for cmake and change directory to it, for example,
 
