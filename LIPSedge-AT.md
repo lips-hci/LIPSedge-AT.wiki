@@ -86,7 +86,6 @@ Users can use terminal interface to operate Linux of LIPSedge AT via the UART-US
 ##Update and upgrade apt##
 
 Makesure all needed tool for the following installation can be found. You can run apt update and upgrade first.
-
 ```
 sudo apt-get update
 sudo apt-get upgrade
@@ -97,7 +96,6 @@ sudo apt-get upgrade
 OpenCV is a famous computer vision library that LIPS SDK need.
 
 * Install required packages for building OpenCV 2.
-
 ```
 sudo apt-get install cmake pkg-config libgtk2.0-dev
 ```
@@ -105,19 +103,16 @@ sudo apt-get install cmake pkg-config libgtk2.0-dev
 * Download OpenCV 2.4.11 Linux version source code from [here](http://opencv.org/downloads.html).
 
 * Extract and enter OpenCV root folder, for example
-
 ```
 cd ~/opencv-2.4.11
 ```
 
 * Create a folder for cmake and change directory to it, for example,
-
 ```
 mkdir build && cd build
 ```
 
 * Enter following command to generate cmake files
-
 ```
 cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local ..
 ```
