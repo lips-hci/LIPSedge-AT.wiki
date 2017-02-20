@@ -4,7 +4,7 @@
 
 - [Introduction](#introduction)
 - [Environment Setup](#environment-setup)
-	- [Check information via UART-USB](#check-information-via-uart-usb)
+	- [Terminal connection via UART-USB](#terminal-connection-via-uart-usb)
 	- [Data transfer via ethernet](#data-transfer-via-ethernet)
 - [System Requirements](#system-requirements)
     - [Supported Linux Distribution](#supported-linux-distribution)
@@ -45,9 +45,11 @@ If you don't have one and are interesting with it, please contact with us by e-m
 
 #Environment Setup#
 
-This section describe how to connect the LIPSedge AT and operate it.
+This section describes how to connect the LIPSedge AT and use it.
 
-##Check information via UART-USB##
+##Terminal connection via UART-USB##
+
+Users can use terminal interface to operate Linux of LIPSedge AT via the UART-USB port on it.
 
 * Connect UART-USB in LIPSedge AT with PC-USB3.0 port
 ![AT Ports](https://raw.githubusercontent.com/wiki/samjeng/openni_linux/images/PortsInAT.png)
@@ -56,20 +58,24 @@ This section describe how to connect the LIPSedge AT and operate it.
 
 > ###Note###
 > UART Setup is 115200 and 8n1 as the following picture.
-
 ![UART Setup](https://raw.githubusercontent.com/wiki/samjeng/openni_linux/images/SerialPortSetup.PNG)
 
 * Login into Linux in LIPSedge AT. If you need the login account and password, please contact with us by [info@lips-hci.com](mailto:info@lips-hci.com).
-
 ![Login Page in AT](https://raw.githubusercontent.com/wiki/samjeng/openni_linux/images/ATLogin.PNG)
 
-* Use ipconfig to check IP address of LIPSedge AT
+* Use ipconfig to check IP address of LIPSedge AT.
+
+* You can also do any operation on it just like a Linux.
 
 ##Data transfer via ethernet##
 
 * Use FTP client, like [Filezilla](https://filezilla-project.org/), to connet the FTP server on LIPSedge AT. If you need the login account and password, please contact with us by [info@lips-hci.com](mailto:info@lips-hci.com).
 ![AT Ports](https://raw.githubusercontent.com/wiki/samjeng/openni_linux/images/FileZillaSetup.PNG)
-* Send file into LIPSedge AT via FTP
+
+> ###Note###
+> Before do that, you should get the IP address first. See [Terminal connection via UART-USB.](#terminal-connection-via-uart-usb)
+
+* Send file into LIPSedge AT via FTP.
 
 #System Requirements#
 
@@ -132,7 +138,7 @@ sudo make install
 
 ##Run NiRecorder##
 
-NiRecorder is a sample program to record depth data and RGB data into a .oni file. It record 100 frames in every executing. For developer, it is a easy way to verify sensor work well or not. You can execute the command:
+NiRecorder is a sample program to record depth data and RGB data into a .oni file. It record 100 frames in every executing. For developer, it is a easy way to verify sensor work or not. You can execute the command:
 
 ```
 ./NiRecorder
