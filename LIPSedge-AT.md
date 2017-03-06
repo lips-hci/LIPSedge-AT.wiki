@@ -52,16 +52,26 @@ This section describes how to connect the LIPSedge AT and use it.
 Users can use terminal interface to operate Linux of LIPSedge AT via the UART-USB port on it.
 
 * Connect UART-USB in LIPSedge AT with PC-USB3.0 port
-![AT Ports](https://raw.githubusercontent.com/wiki/samjeng/openni_linux/images/PortsInAT.png)
+
+![AT Ports](https://raw.githubusercontent.com/wiki/lips-hci/openni_linux/images/PortsInAT.png)
+
+
+> ###Note###
+> Not on the SW1 and SW2: make sure the switches SW1 and SW2 are in the off status. 
+
+>![Switches on AT](https://raw.githubusercontent.com/wiki/lips-hci/openni_linux/images/SwitchsInAT.jpg)
+
 * Connect LIPSedge AT to the ethernet which is under DHCP service. 
 * Use terminal tool, like [TeraTerm](https://ttssh2.osdn.jp/), to connect LIPSedge AT Linux console.
 
 > ###Note###
 > UART Setup is 115200 and 8n1 as the following picture.
-![UART Setup](https://raw.githubusercontent.com/wiki/samjeng/openni_linux/images/SerialPortSetup.PNG)
+
+>![UART Setup](https://raw.githubusercontent.com/wiki/lips-hci/openni_linux/images/SerialPortSetup.PNG)
 
 * Login into Linux in LIPSedge AT. If you need the login account and password, please contact with us by [info@lips-hci.com](mailto:info@lips-hci.com).
-![Login Page in AT](https://raw.githubusercontent.com/wiki/samjeng/openni_linux/images/ATLogin.PNG)
+
+![Login Page in AT](https://raw.githubusercontent.com/wiki/lips-hci/openni_linux/images/ATLogin.PNG)
 
 * Use ipconfig to check IP address of LIPSedge AT.
 
@@ -70,7 +80,8 @@ Users can use terminal interface to operate Linux of LIPSedge AT via the UART-US
 ##Data transfer via ethernet##
 
 * Use FTP client, like [Filezilla](https://filezilla-project.org/), to connet the FTP server on LIPSedge AT. If you need the login account and password, please contact with us by [info@lips-hci.com](mailto:info@lips-hci.com).
-![AT Ports](https://raw.githubusercontent.com/wiki/samjeng/openni_linux/images/FileZillaSetup.PNG)
+
+![AT Ports](https://raw.githubusercontent.com/wiki/lips-hci/openni_linux/images/FileZillaSetup.PNG)
 
 > ###Note###
 > Before do that, you should get the IP address first. See [Terminal connection via UART-USB.](#terminal-connection-via-uart-usb)
