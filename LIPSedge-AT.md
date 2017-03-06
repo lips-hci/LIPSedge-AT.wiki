@@ -57,7 +57,7 @@ Users can use terminal interface to operate Linux of LIPSedge AT via the UART-US
 
 
 > ###Note###
-> Not on the SW1 and SW2: make sure the switches SW1 and SW2 are in the off status. 
+> Not on the SW1 and SW3: make sure the switches SW1 and SW3 are in the off status. 
 
 >![Switches on AT](https://raw.githubusercontent.com/wiki/lips-hci/openni_linux/images/SwitchsInAT.jpg)
 
