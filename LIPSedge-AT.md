@@ -51,7 +51,7 @@ This section describes how to connect the LIPSedge AT and use it.
 
 Users can use terminal interface to operate Linux of LIPSedge AT via the UART-USB port on it.
 
-* Connect UART-USB in LIPSedge AT with PC-USB3.0 port
+* Connect UART-USB in LIPSedge AT with PC-USB port
 
 ![AT Ports](https://raw.githubusercontent.com/wiki/lips-hci/openni_linux/images/PortsInAT.png)
 
