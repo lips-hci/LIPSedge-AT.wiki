@@ -118,7 +118,15 @@ sudo ./install.sh
 
 ##NiViewer##
 
-Enter LIPS SDK root folder and execute:
+NiViewer.exe must **be executed in terminal**. And it is in the directory:
+
+* x86+OpenNI1.5 -> SDK_root/Samples/Bin/x86-Release/
+
+* x64+OpenNI1.5 -> SDK_root/Samples/Bin/x64-Release/
+
+* x86/x64+OpenNI2.2 -> SDK_root/Tools/
+
+Move to LIPS SDK root folder and execute like that:
 
 ```
 ./Samples/Bin/x64-Release/NiViewer
@@ -126,14 +134,15 @@ Enter LIPS SDK root folder and execute:
 
 > ###Note###
 
-> "Samples/Bin/x64-Release/" is the path which LIPS SDK put the example exective file into. It is different according to the platform of LIPS-SDK.
+> If it occurs error message as following while running NiViewer.exe:
+ 
+> "error while loading shared libraries: libglut.so.3: cannot open shared object file: No such file or directory"
 
-> * x86+OpenNI1.5 -> Samples/Bin/x86-Release/
+> please install library freeglut:
 
-> * x64+OpenNI1.5 -> Samples/Bin/x64-Release/
-
-> * x86/x64+OpenNI2.2 -> Tools/
-
+> ```
+> sudo apt-get install freeglut3
+> ```
 ##NiSimpleViewer##
 
 #Develop for PC Application#
