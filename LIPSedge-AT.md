@@ -152,7 +152,7 @@ NiRecorder is a sample program to record depth data and RGB data into a .oni fil
 
 > Note: The NiRecorder should run on LIPSedge AT.
 
-Then you can get a recording.oni file in the same directory. The recording.oni can be playbacked by NiReader.exe in Windows/Linux.
+Then you can get a recording.oni file in the same directory. The recording.oni can be playbacked by NiViewer.exe in Windows/Linux.
 
 ##Run UDP server##
 
