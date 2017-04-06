@@ -1,6 +1,6 @@
-#LIPSedge DL User Guide#
+# LIPSedge DL User Guide #
 
-#Table of Contents#
+# Table of Contents #
 
 - [Introduction](#introduction)
 - [Hardware Setup](#hardware-setup)
@@ -19,7 +19,7 @@
 	- [Build samples](#build-samples)
 	- [Build your own application](#build-your-own-application)
 	
-#Introduction#
+# Introduction #
 
 LIPS is a leading company in Taiwan specialized in Time-of-Flight (ToF) and Stereo vision technology including middleware and hardware ranging from consumer to industrial products such as 3D Scanning, 3D Surveillance, Gaming, Smart TVs, Biometric Recognition, Robotics,…etc.
 We have two different model for different user. See more introduction in 
@@ -33,19 +33,19 @@ This Wiki is for the user who
 
 If you don't have one and are interesting with it, please contact with us by e-mail [info@lips-hci.com](mailto:info@lips-hci.com)
 
-> ###Note###
+> ### Note ###
 
 > If you are the user of LIPSedge AT, please see the [[LIPSedge AT|LIPSedge-AT]] wiki page.
 
-#Hardware Setup#
+# Hardware Setup #
 
-#System Requirements and Environment Preparing#
+# System Requirements and Environment Preparing #
 
-##Supported Linux Distribution##
+## Supported Linux Distribution ##
 
 * Ubuntu 14.04 or later
 
-##Update and upgrade apt##
+## Update and upgrade apt ##
 
 Makesure all needed tool for the following installation can be found. You can run apt update and upgrade first.
 
@@ -54,7 +54,7 @@ sudo apt-get update
 sudo apt-get upgrade
 ```
 
-##Install OpenCV##
+## Install OpenCV ##
 
 OpenCV is a famous computer vision library that LIPS SDK need.
 
@@ -96,13 +96,13 @@ make
 sudo make install
 ```
 
-##Install USB library##
+## Install USB library ##
 
 ```
 sudo apt-get install libusb-1.0-0
 ```
 
-##Install LIPS camera SDK##
+## Install LIPS camera SDK ##
 
 * Download SDK from [LIPS SDK] (http://www.lips-hci.com/products/sdk/)
 
@@ -114,9 +114,9 @@ sudo apt-get install libusb-1.0-0
 sudo ./install.sh
 ```
 
-#Run Example Program#
+# Run Example Program #
 
-##NiViewer##
+## NiViewer ##
 
 NiViewer.exe must **be executed in terminal**. And it is in the directory:
 
@@ -132,7 +132,7 @@ Move to LIPS SDK root folder and execute like that:
 ./Samples/Bin/x64-Release/NiViewer
 ```
 
-> ###Note###
+> ### Note ###
 
 > If it occurs error message as following while running NiViewer.exe:
  
@@ -143,11 +143,11 @@ Move to LIPS SDK root folder and execute like that:
 > ```
 > sudo apt-get install freeglut3
 > ```
-##NiSimpleViewer##
+## NiSimpleViewer ##
 
-#Develop for PC Application#
+# Develop for PC Application #
 
-##Install Git##
+## Install Git ##
 
 Install Git if you didn't install before.
 
@@ -155,7 +155,7 @@ Install Git if you didn't install before.
 sudo apt-get install git-core
 ```
 
-##Download sample code##
+## Download sample code ##
 
 Download the project into the SDK folder via Git clone form this repository.
 
@@ -163,9 +163,9 @@ Download the project into the SDK folder via Git clone form this repository.
 git clone https://github.com/lips-hci/openni_linux.git LIPS_Sample
 ```
 
-##Build samples##
+## Build samples ##
 
-###NiSimpleViewer###
+### NiSimpleViewer ###
 
 ```
 cd LIPS_Sample/NiSimpleViewer
