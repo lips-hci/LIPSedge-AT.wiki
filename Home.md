@@ -34,7 +34,6 @@ This Wiki is for the user who
 If you don't have one and are interesting with it, please contact with us by e-mail [info@lips-hci.com](mailto:info@lips-hci.com)
 
 > ### Note ###
-
 > If you are the user of LIPSedge AT, please see the [[LIPSedge AT|LIPSedge-AT]] wiki page.
 
 # Hardware Setup #
@@ -133,16 +132,13 @@ Move to LIPS SDK root folder and execute like that:
 ```
 
 > ### Note ###
-
 > If it occurs error message as following while running NiViewer.exe:
- 
 > "error while loading shared libraries: libglut.so.3: cannot open shared object file: No such file or directory"
-
 > please install library freeglut:
-
 > ```
 > sudo apt-get install freeglut3
 > ```
+
 ## NiSimpleViewer ##
 
 # Develop for PC Application #
