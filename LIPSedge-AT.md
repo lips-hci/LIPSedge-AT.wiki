@@ -225,7 +225,7 @@ Then you could use 'docker run' command to launch the container
 docker run -it -v /usr/bin/qemu-arm-static:/usr/bin/qemu-arm-static lips/aarch32_openni /bin/bash
 ```
 
-##Build samples in docker##
+## Build samples in docker ##
 Please refer the section ["Download LIPS Sample Code" ](#download-sample-code)to download sample code from github, and modify the compile flags defined in Makefile, i.e., modify CPPFLAGS and LDFLAGS from
 
 ```
