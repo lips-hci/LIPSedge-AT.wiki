@@ -6,15 +6,14 @@
 - [Environment Setup](#environment-setup)
 	- [Terminal connection via UART-USB](#terminal-connection-via-uart-usb)
 	- [Data transfer via ethernet](#data-transfer-via-ethernet)
-- [System Requirements](#system-requirements)
-    - [Supported Linux Distribution](#supported-linux-distribution)
-	- [Update and upgrade apt](#update-and-upgrade-apt)
-    - [Install OpenCV](#install-opencv)
 - [Run Example Program](#run-example-program)
 	- [Run NiRecorder](#run-nirecorder)
 	- [Run UDP server](#run-udp-server)
 	- [Run UDP receiver](#run-udp-receiver)
 - [Develop for PC Application](#develop-for-pc-application)
+	- [Supported Linux Distribution](#supported-linux-distribution)
+	- [Update and upgrade apt](#update-and-upgrade-apt)
+	- [Install OpenCV](#install-opencv)
 	- [Install Git](#install-git)
 	- [Download sample code](#download-sample-code)
 	- [Build samples](#build-samples)
@@ -86,7 +85,39 @@ Users can use terminal interface to operate Linux of LIPSedge AT via the UART-US
 
 * Send file into LIPSedge AT via FTP.
 
-# System Requirements #
+# Run Example Program #
+
+## Run NiRecorder ##
+
+NiRecorder is a sample program to record depth data and RGB data into a .oni file. It record 100 frames in every executing. For developer, it is a easy way to verify sensor work or not. You can execute the command:
+
+```
+./NiRecorder
+```
+
+> Note: The NiRecorder should run on LIPSedge AT.
+
+Then you can get a recording.oni file in the same directory. The recording.oni can be playbacked by NiViewer.exe in Windows/Linux.
+
+## Run UDP server ##
+
+Before running NiUDPServer on LIPSedge AT, the LIPSedge AT need connect via ethernet to the client, which should be a PC and ready to run "UDP receiver". And you must exactly know client's IP address. For example, if client's IP address is 192.168.1.2, you need execute the command:
+
+```
+./NiUDPServer 192.168.1.2
+```
+
+> Note: The NiUDPServer should run on LIPSedge AT.
+
+## Run UDP receiver ##
+
+For running NiUDPClient on PC, you need [pre-install OpenCV](#install-opencv). And you also need to know server's IP address. For example, server's IP address is 192.168.1.10:
+
+```
+./NiUDPClient 192.168.1.10
+```
+
+# Develop for PC Application #
 
 ## Supported Linux Distribution ##
 
@@ -137,40 +168,6 @@ make
 ```
 sudo make install
 ```
-
-# Run Example Program #
-
-## Run NiRecorder ##
-
-NiRecorder is a sample program to record depth data and RGB data into a .oni file. It record 100 frames in every executing. For developer, it is a easy way to verify sensor work or not. You can execute the command:
-
-```
-./NiRecorder
-```
-
-> Note: The NiRecorder should run on LIPSedge AT.
-
-Then you can get a recording.oni file in the same directory. The recording.oni can be playbacked by NiViewer.exe in Windows/Linux.
-
-## Run UDP server ##
-
-Before running NiUDPServer on LIPSedge AT, the LIPSedge AT need connect via ethernet to the client, which should be a PC and ready to run "UDP receiver". And you must exactly know client's IP address. For example, if client's IP address is 192.168.1.2, you need execute the command:
-
-```
-./NiUDPServer 192.168.1.2
-```
-
-> Note: The NiUDPServer should run on LIPSedge AT.
-
-## Run UDP receiver ##
-
-For running NiUDPClient on PC, you need [pre-install OpenCV](#install-opencv). And you also need to know server's IP address. For example, server's IP address is 192.168.1.10:
-
-```
-./NiUDPClient 192.168.1.10
-```
-
-# Develop for PC Application #
 
 ## Install Git ##
 
