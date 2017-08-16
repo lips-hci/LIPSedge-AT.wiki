@@ -63,7 +63,7 @@ OpenCV is a famous computer vision library that LIPS SDK need.
 sudo apt-get install cmake pkg-config libgtk2.0-dev
 ```
 
-* Download OpenCV 2.4.11 Linux version source code from [here](http://opencv.org/downloads.html).
+* Download OpenCV 2.4.11 Linux version source code from [here](http://opencv.org/releases.html).
 
 * If your Linux distribution is Ubuntu 16.04 or newer, please download OpenCV 3.1.0
 
