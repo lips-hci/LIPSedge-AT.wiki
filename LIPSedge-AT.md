@@ -70,7 +70,7 @@ Users can use terminal interface to operate Linux of LIPSedge AT via the UART-US
 
 ![Login Page in AT](https://raw.githubusercontent.com/wiki/lips-hci/openni_linux/images/ATLogin.PNG)
 
-* Use ipconfig to check IP address of LIPSedge AT.
+* Use ifconfig to check IP address of LIPSedge AT.
 
 * You can also do any operation on it just like a Linux.
 
