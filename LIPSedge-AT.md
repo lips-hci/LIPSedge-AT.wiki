@@ -74,7 +74,7 @@ Users can use terminal interface to operate Linux of LIPSedge AT via the UART-US
 
 * To change IP address, e.g. 192.168.0.10, use ifconfig command:
 ```
-root@cyclon5:~# ifconfig eth0 192.168.0.10 netmast 255.255.255.0
+root@cyclon5:~# ifconfig eth0 192.168.0.10 netmask 255.255.255.0
 ```
 * You can do any operation on it just like using common Linux-like system
 
